@@ -1,0 +1,74 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===========================
+# Virtual Environments
+# ===========================
+env/
+venv/
+.venv/
+ENV/
+
+# ===========================
+# Pre-trained Models (large binary files)
+# ===========================
+models/bert-base-chinese/
+
+# ===========================
+# Trained Checkpoints
+# ===========================
+*.pt
+*.pth
+
+# ===========================
+# Outputs & Artifacts
+# ===========================
+outputs/
+logs/
+*.log
+
+# ===========================
+# Word Reports
+# ===========================
+*.docx
+
+# ===========================
+# Node.js (docx generation)
+# ===========================
+node_modules/
+package-lock.json
+generate_paper.js
+
+# ===========================
+# Temporary unpacked dirs (docx editing)
+# ===========================
+unpacked*/
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ===========================
+# IDE
+# ===========================
+.vscode/
+.idea/
+*.iml
